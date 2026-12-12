@@ -1,6 +1,6 @@
 - **Nama** : Rayhan eka putra
 - **NIM** : 241011400700
-- **Kelas** : (Reg B / Reg C)
+- **Kelas** : Reg B
 - **RANDOM_STATE** : 100 (dua digit terakhir NIM = 00)
 
 Seluruh algoritma (StandardScaler, KMeans, silhouette score, PCA, GridWorld, Q-Learning) ditulis sendiri dengan NumPy. Library lain hanya `pandas` dan `matplotlib`; scikit-learn dipakai hanya pada bagian Bonus. Notebook lengkap: [`tugas_UAS.ipynb`](tugas_UAS.ipynb).
